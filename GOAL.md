@@ -1,0 +1,1 @@
+get_initials() in initials.py crashes with IndexError when given a single name like Madonna. It should return just the first letter. Also handle 3+ names by returning all initials. Run test_initials.py to verify.
