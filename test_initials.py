@@ -8,3 +8,9 @@ def test_initials_three_names():
 
 def test_initials_single_name():
     assert get_initials("Madonna") == "M"
+
+def test_initials_empty_string():
+    assert get_initials("") == ""
+
+def test_initials_hyphenated_name():
+    assert get_initials("Mary-Jane Watson") == "MW"

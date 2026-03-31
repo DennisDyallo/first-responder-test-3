@@ -1,0 +1,11 @@
+name: first-responder-test-3
+team: platform-test@yubico.com
+
+components:
+  app:
+    src: .
+    port: 8080
+    subdomain: first-responder-test-3
+    healthCheck:
+      path: /health
+    egressFQDNs: []
