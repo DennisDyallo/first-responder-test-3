@@ -1,0 +1,13 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    uses: Yubico/infra-deploykit/.github/workflows/deploykit.yaml@main
+    permissions:
+      contents: read
+      id-token: write
